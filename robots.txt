@@ -7,3 +7,8 @@ Sitemap: https://spartan3055.github.io/grease-hauler-finder/sitemap.xml
 Sitemap: https://spartan3055.github.io/snow-service-log/sitemap.xml
 Sitemap: https://spartan3055.github.io/educator-deduction-2026/sitemap.xml
 Sitemap: https://spartan3055.github.io/livestock-project-tax/sitemap.xml
+Sitemap: https://spartan3055.github.io/plainly-given/feed.xml
+Sitemap: https://spartan3055.github.io/grease-hauler-finder/feed.xml
+Sitemap: https://spartan3055.github.io/snow-service-log/feed.xml
+Sitemap: https://spartan3055.github.io/educator-deduction-2026/feed.xml
+Sitemap: https://spartan3055.github.io/livestock-project-tax/feed.xml
